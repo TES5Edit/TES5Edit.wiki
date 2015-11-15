@@ -48,7 +48,7 @@ Since you altered a file now GFW has a blue dot on the changes tab.
 
 Click the Changes tab and you will see a list of the files you have altered.
 
-![Altered Files](http://i.imgur.com/AUzRG69.jpg)
+![Altered Files](http://i.imgur.com/ea1QE8n.jpg)
 
 
 
