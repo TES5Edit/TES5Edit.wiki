@@ -36,6 +36,12 @@ Once the Clone is finished select the Repo on the Left side.  Git for Windows wi
 
 ![Done](http://i.imgur.com/xcDTqIh.jpg)
 
+### Before Making Changes
+
+Try to sync any changes form the repo prior to editing the files.  However, as long as your changes don't cause a conflict GFW will automatically pull changes from the repo and then sync and changes you have made.
+
+![Sync First Done](http://i.imgur.com/kmc9dte.jpg)
+
 ### Making Changes
 
 With the TES5Edit repository selected choose the branch you wish to update and then go to the upper right corner in GFW and click the gear icon.  Then select "Open in explorer" to view the repository contents in the Windows Explorer.  Edit the file(s) you want to make changes to using your text editor or appropriate tool of choice, then once you're done, save the file and switch back to GFW.
@@ -62,16 +68,11 @@ Once you are done commiting all the changes the tab will be empty.
 
 ![No More Changes](http://i.imgur.com/9ulMHVs.jpg)
 
-Once you do that the changes are only on your local copy stored on your computer.  The changes are not on the Repo yet.
-![Uncommitted Changes](http://i.imgur.com/VtmNmr9.jpg)
+Once you do that the changes are only on your local copy stored on your computer.  The changes are not on the Repo yet.  Click the History Tab and you will notice the changes are in queue to be pushed to the Repo.  You can click the small dots in the commit line or you can click the circles on the right under the sync button to select specific commits.
 
-Click Show and add a description for the commit.  Type additional comments in the Description Field if needed.  Once you are finished click Commit.
+![Sync To Repo](http://i.imgur.com/ak4DPlo.jpg)
 
-![Commit](http://i.imgur.com/nFsI6Cf.jpg)
-
-Your Commit is now in the queue.  Until it is Synced with the Repo the change will only show up on your local HD.  Click Sync in the upper right corner to Sync the Commit with the Repo.  You are given a very short amount of time (a few seconds) to undo a Commit if needed.
-
-![Sync](http://i.imgur.com/IPIRa40.jpg)
+To Sync the changes just click Sync and all the queued changes will appear on the repo.
 
 ### Additional Changes
 
