@@ -28,6 +28,10 @@ Browse to where you want the files stored
 
 ![Browse](http://i.imgur.com/74A5EQ5.jpg)
 
+You will see a progress bar.
+
+![Progress Bar](http://i.imgur.com/UOHyhSW.jpg)
+
 Once the Clone is finished you will see the Commits made to the Repository.  Since we have a non traditional Repo don't change Master above the History of Commits.  If changes need to be made for a more traditional Repository that can be done at a later time.
 
 ![Done](http://i.imgur.com/7wVuePa.jpg)
