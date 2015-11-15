@@ -32,9 +32,9 @@ You will see a progress bar.
 
 ![Progress Bar](http://i.imgur.com/UOHyhSW.jpg)
 
-Once the Clone is finished you will see the Commits made to the Repository.  Since we have a non traditional Repo don't change Master above the History of Commits.  If changes need to be made for a more traditional Repository that can be done at a later time.
+Once the Clone is finished select the Repo on the Left side.  Git for Windows will default to the Changes Tab and the master branch.  Select History at the top of the screen to see the Commits made to the Repository.
 
-![Done](http://i.imgur.com/7wVuePa.jpg)
+![Done](http://i.imgur.com/xcDTqIh.jpg)
 
 ### Making Changes
 
