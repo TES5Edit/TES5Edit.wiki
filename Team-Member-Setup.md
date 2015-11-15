@@ -54,11 +54,15 @@ Click one of the files and GFW will show you the Diff for the selected file.
 
 ![Select For Diff](http://i.imgur.com/kmj2uKX.jpg)
 
-To commit the change type something in the summary box.  Keep it brief and specific.  If you need to make a longer comment use the Description Box.
+To commit the change type something in the summary box.  Keep it brief and specific.  If you need to make a longer comment use the Description Box.  Once you have done that click Commit at the bottom.
 
-![Commit Change](http://i.imgur.com/NUbmsBn.jpg)
+![Commit Change](http://i.imgur.com/ZWERJzl.jpg)
 
+Once you are done commiting all the changes the tab will be empty.
 
+![No More Changes](http://i.imgur.com/ZWERJzl.jpg)
+
+Once you do that the changes are only on your local copy stored on your computer.  The changes are not on the Repo yet.
 ![Uncommitted Changes](http://i.imgur.com/VtmNmr9.jpg)
 
 Click Show and add a description for the commit.  Type additional comments in the Description Field if needed.  Once you are finished click Commit.
