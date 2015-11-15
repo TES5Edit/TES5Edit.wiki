@@ -38,7 +38,7 @@ Once the Clone is finished select the Repo on the Left side.  Git for Windows wi
 
 ### Before Making Changes
 
-Try to sync any changes form the repo prior to editing the files.  However, as long as your changes don't cause a conflict GFW will automatically pull changes from the repo and then sync and changes you have made.
+Try to sync any changes form the repo prior to editing the files.  However, as long as your changes don't cause a conflict GFW will automatically pull changes from the repo and then sync any changes you have made.
 
 ![Sync First Done](http://i.imgur.com/kmc9dte.jpg)
 
