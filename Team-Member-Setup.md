@@ -38,9 +38,9 @@ Once the Clone is finished select the Repo on the Left side.  Git for Windows wi
 
 ### Making Changes
 
-Select the TES5Edit-GoogleCode repository that contains the file(s).  In GFW, then click the gear icon in the upper right corner of the window and select "Open in explorer" to view the repository contents.
+With the TES5Edit repository selected choose the branch you wish to update and then go to the upper right corner in GFW and click the gear icon.  Then select "Open in explorer" to view the repository contents in the Windows Explorer.  Edit the file(s) you want to make changes to using your text editor or appropriate tool of choice, then once you're done, save the file and switch back to GFW.
 
-Edit the file(s) you want to make changes to using your text editor or appropriate tool of choice, then once you're done, save the file and switch back to GFW.  You will see Uncommited Changes as shown below.
+![Making Changes](http://i.imgur.com/GthMCDV.jpg)
 
 ![Uncommitted Changes](http://i.imgur.com/VtmNmr9.jpg)
 
