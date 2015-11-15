@@ -54,6 +54,11 @@ Click one of the files and GFW will show you the Diff for the selected file.
 
 ![Select For Diff](http://i.imgur.com/kmj2uKX.jpg)
 
+To commit the change type something in the summary box.  Keep it brief and specific.  If you need to make a longer comment use the Description Box.
+
+![Commit Change](http://i.imgur.com/NUbmsBn.jpg)
+
+
 ![Uncommitted Changes](http://i.imgur.com/VtmNmr9.jpg)
 
 Click Show and add a description for the commit.  Type additional comments in the Description Field if needed.  Once you are finished click Commit.
