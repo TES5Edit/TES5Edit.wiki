@@ -50,7 +50,9 @@ Click the Changes tab and you will see a list of the files you have altered.
 
 ![Altered Files](http://i.imgur.com/ea1QE8n.jpg)
 
+Click one of the files and GFW will show you the Diff for the selected file.
 
+![Select For Diff](http://i.imgur.com/kmj2uKX.jpg)
 
 ![Uncommitted Changes](http://i.imgur.com/VtmNmr9.jpg)
 
