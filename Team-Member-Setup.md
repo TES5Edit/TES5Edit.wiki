@@ -20,9 +20,9 @@ Click Clone and ignore the Name and Local Path
 
 ![Clone](http://i.imgur.com/2Z327w8.jpg)
 
-Select the orginization, then the Repo which is TES5Edit-GoogleCode, then click Clone.
+Select the orginization, then the Repo which will be TES5Edit, then click Clone.
 
-![Choose Clone](http://i.imgur.com/wBXiu73.jpg)
+![Choose Clone](http://i.imgur.com/jjBJZzE.jpg)
 
 Browse to where you want the files stored
 
