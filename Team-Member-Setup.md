@@ -14,7 +14,7 @@ Instructions will show how to make a commit using GitHub for Windows (GFW).
 
 Click the +v in the Upper left corner
 
-![Select Repo](http://imgur.com/KjNqhPP)
+![Select Repo](http://i.imgur.com/KjNqhPP.jpg)
 
 Click Clone and ignore the Name and Local Path
 
