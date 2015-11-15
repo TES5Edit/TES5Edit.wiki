@@ -42,6 +42,16 @@ With the TES5Edit repository selected choose the branch you wish to update and t
 
 ![Making Changes](http://i.imgur.com/GthMCDV.jpg)
 
+Since you altered a file now GFW has a blue dot on the changes tab.
+
+![Changes Made](http://i.imgur.com/H17aK2z.jpg)
+
+Click the Changes tab and you will see a list of the files you have altered.
+
+![Altered Files](http://i.imgur.com/AUzRG69.jpg)
+
+
+
 ![Uncommitted Changes](http://i.imgur.com/VtmNmr9.jpg)
 
 Click Show and add a description for the commit.  Type additional comments in the Description Field if needed.  Once you are finished click Commit.
