@@ -18,7 +18,7 @@ Click the +v in the Upper left corner
 
 Click Clone and ignore the Name and Local Path
 
-![Clone](http://i.imgur.com/WdmpLUy.jpg)
+![Clone](http://i.imgur.com/2Z327w8.jpg)
 
 Select the orginization, then the Repo which is TES5Edit-GoogleCode, then click Clone.
 
