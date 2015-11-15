@@ -60,7 +60,7 @@ To commit the change type something in the summary box.  Keep it brief and speci
 
 Once you are done commiting all the changes the tab will be empty.
 
-![No More Changes](http://i.imgur.com/ZWERJzl.jpg)
+![No More Changes](http://i.imgur.com/9ulMHVs.jpg)
 
 Once you do that the changes are only on your local copy stored on your computer.  The changes are not on the Repo yet.
 ![Uncommitted Changes](http://i.imgur.com/VtmNmr9.jpg)
