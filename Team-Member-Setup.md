@@ -72,7 +72,7 @@ Once you do that the changes are only on your local copy stored on your computer
 
 ![Sync To Repo](http://i.imgur.com/ak4DPlo.jpg)
 
-To Sync the changes just click Sync and all the queued changes will appear on the repo.
+To Sync the changes just click Sync and all the queued changes will appear on the repo.  Remember, as long as your changes don't cause a conflict GFW will automatically pull changes from the repo and then sync any changes you have made.
 
 ### Additional Changes
 
