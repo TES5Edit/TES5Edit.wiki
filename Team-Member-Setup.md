@@ -12,35 +12,27 @@ Instructions will show how to make a commit using GitHub for Windows (GFW).
 
 ### Cloning the Repository
 
-Click the +v in the Upper left corner
+Click the File in the Upper left corner and Click Clone repository.
 
-![Select Repo](http://i.imgur.com/KjNqhPP.jpg)
+![Select Repo](https://i.imgur.com/yHGd3EM.jpg)
 
-Click Clone and ignore the Name and Local Path
+Scroll through the list until you find the TES5Edit Repository, change the Local path if needed, and click Clone.
 
-![Clone](http://i.imgur.com/2Z327w8.jpg)
-
-Select the orginization, then the Repo which will be TES5Edit, then click Clone.
-
-![Choose Clone](http://i.imgur.com/jjBJZzE.jpg)
-
-Browse to where you want the files stored
-
-![Browse](http://i.imgur.com/74A5EQ5.jpg)
+![Clone](https://i.imgur.com/gKiiNeN.jpg)
 
 You will see a progress bar.
 
-![Progress Bar](http://i.imgur.com/UOHyhSW.jpg)
+![Progress Bar](https://i.imgur.com/yjvZqAY.jpg)
 
-Once the Clone is finished select the Repo on the Left side.  Git for Windows will default to the Changes Tab and the master branch.  Select History at the top of the screen to see the Commits made to the Repository.
+At the top of the window you will see the Current Repository Selected, the Changes and History tabs, the Current Branch, and the Fetch/Pull/Push button. The button labeled Fetch will change depending on the status of the Repository.
 
-![Done](http://i.imgur.com/xcDTqIh.jpg)
+![Done](https://i.imgur.com/NNOB1Fb.jpg)
 
 ### Before Making Changes
 
-Try to sync any changes form the repo prior to editing the files.  However, as long as your changes don't cause a conflict GFW will automatically pull changes from the repo and then sync any changes you have made.
+Try to sync any changes form the repository using Fetch prior to editing the files.  However, as long as your changes don't cause a conflict GFW will automatically pull changes from the repo and then sync any changes you have made.
 
-![Sync First Done](http://i.imgur.com/kmc9dte.jpg)
+![Sync First Done](https://i.imgur.com/fjVMKTS.jpg)
 
 ### Making Changes
 
